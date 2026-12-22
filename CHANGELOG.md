@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`f0c6b89`](https://github.com/stdlib-js/stdlib/commit/f0c6b894b24645e2af5f2ae706dbd3edcd465336) - **docs:** improve doctests for complex number typed arrays in `strided/base/reinterpret-complex128` [(#17291)](https://github.com/stdlib-js/stdlib/pull/17291) _(by naman goyal)_
 -   [`3a68571`](https://github.com/stdlib-js/stdlib/commit/3a68571c9986c75439da1e4ca96055bef4b892ad) - **docs:** improve doctests for complex number typed arrays in `strided` [(#12032)](https://github.com/stdlib-js/stdlib/pull/12032) _(by Karan Anand)_
 
 </details>
@@ -24,9 +25,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   naman goyal
 
 </section>
 
